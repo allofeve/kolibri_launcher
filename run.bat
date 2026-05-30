@@ -1,0 +1,1 @@
+qemu-system-i386 -fda kolibri.img -boot a

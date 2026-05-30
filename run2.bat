@@ -1,0 +1,1 @@
+qemu-system-i386 -drive file=kolibri.img,index=0,if=floppy,format=raw -boot a
